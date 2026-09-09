@@ -6,6 +6,9 @@ I joined this class hoping it would help me learn game theory, or the design asp
 The textbook seems decent so far. Lots of this is advice I have heard before in someway or another, but it's good advice, so it's not like thats an issue. Plus, the author is making an "intro level" book, so they need to assume that they are working with someone who has no previous knowledge of gamedev. I disagree with the author's branding of the Sims and pre-End update minecraft as "Toys and not games" seemingly because they lack a defined "loss" state, (Minecraft VERY MUCH had a "loss state" pre-End, it's called death) and the Sims "having no goal" is also a strange thing to say, as much like real life, in the Sims the "goal" is to have a good life (unless the player want another outcome) and propagate your bloodline, but that is a routine issue with defining base concepts like "a game" or "what is fun", so I suppose it is at least sparking discussion, witch is a good thing in and of itself.
 
 
+Unfortunately, after getting a little bit of progress done in the tutorial for Unity, Unity updated, and something about this broke my script and the progress i had made, despite it all working fine the previous day, and elements that had previously been present had vanished. Thankfully I was not *too* far along, but I do need to now restart my progress from the beginning of the video (hopefully it will go slightly faster as I still have my physical notes ect) which is somewhat demoralizing. Hopefully I can learn to set up version control or something like it that can keep this from happening and allow me to simply reload from a backup instead of starting over.
+
+
 
 
 
