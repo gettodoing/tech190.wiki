@@ -9,6 +9,11 @@ The textbook seems decent so far. Lots of this is advice I have heard before in 
 Unfortunately, after getting a little bit of progress done in the tutorial for Unity, Unity updated, and something about this broke my script and the progress i had made, despite it all working fine the previous day, and elements that had previously been present had vanished. Thankfully I was not *too* far along, but I do need to now restart my progress from the beginning of the video (hopefully it will go slightly faster as I still have my physical notes ect) which is somewhat demoralizing. Hopefully I can learn to set up version control or something like it that can keep this from happening and allow me to simply reload from a backup instead of starting over.
 
 
+Week 2:
+
+
+
+
 
 
 
