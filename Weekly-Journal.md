@@ -13,6 +13,7 @@ Week 2:
 
 
 Our textbook saying the '84 Dune adaptation is "too weird" has made me instantly dislike the author. It immediately gives me an idea of what kind of person he is. An uncreative person who would never do anything considered "weird" or "odd" because he is bound by social convention to absurd degree. This man is not the kind of person I want to be, as a human being. maybe thats harsh, but I dont know if I can trust someone like this.
+Another "golden" line from our textbook "Dark Souls’ theme? “Good versus evil.” lol, infact, lmao. A very shallow man has written this book.
 
 
 
