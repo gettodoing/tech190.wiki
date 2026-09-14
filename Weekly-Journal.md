@@ -15,6 +15,8 @@ Week 2:
 Our textbook saying the '84 Dune adaptation is "too weird" has made me instantly dislike the author. It immediately gives me an idea of what kind of person he is. An uncreative person who would never do anything considered "weird" or "odd" because he is bound by social convention to absurd degree. This man is not the kind of person I want to be, as a human being. maybe thats harsh, but I dont know if I can trust someone like this.
 Another "golden" line from our textbook "Dark Souls’ theme? “Good versus evil.” lol, infact, lmao. A very shallow man has written this book. Its not even a good example of story linking with gameplay, Dark soul's gameplay and world is about struggle, not some binary "good v evil" story. Little Bro probably thinks Gwyn was a good person lmao.
 
+I have hit my first REAL roadblock in this class. Ive put in the code for spawning in pipes correctly (Ive been over it 3 or 4 times by now, its all correct) but it does what its supposed fix. The code I have in *should* spawn in pipes at regular intervals, but instead spawns them all in on each frame, evan though thats not supposed to happen with this code. And class isn't until Thursday so I dont have anyone to ask for help until then.
+
 
 
 
