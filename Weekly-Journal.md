@@ -15,7 +15,13 @@ Week 2:
 Our textbook saying the '84 Dune adaptation is "too weird" has made me instantly dislike the author. It immediately gives me an idea of what kind of person he is. An uncreative person who would never do anything considered "weird" or "odd" because he is bound by social convention to absurd degree. This man is not the kind of person I want to be, as a human being. maybe thats harsh, but I dont know if I can trust someone like this.
 Another "golden" line from our textbook "Dark Souls’ theme? “Good versus evil.” lol, infact, lmao. A very shallow man has written this book. Its not even a good example of story linking with gameplay, Dark soul's gameplay and world is about struggle, not some binary "good v evil" story. Little Bro probably thinks Gwyn was a good person lmao.
 
-I have hit my first REAL roadblock in this class. Ive put in the code for spawning in pipes correctly (Ive been over it 3 or 4 times by now, its all correct) but it does what its supposed fix. The code I have in *should* spawn in pipes at regular intervals, but instead spawns them all in on each frame, evan though thats not supposed to happen with this code. And class isn't until Thursday so I dont have anyone to ask for help until then.
+I have hit my first REAL roadblock in this class. I've put in the code for spawning in pipes correctly (I've been over it 3 or 4 times by now, its all correct) but it does what its supposed fix. The code I have in *should* spawn in pipes at regular intervals, but instead spawns them all in on each frame, evan though thats not supposed to happen with this code. And class isn't until Thursday so I dont have anyone to ask for help until then.
+
+My issue has fix itself. 
+I do not know how. 
+I changed nothing.
+Frankly, I do not care, I am simply annoyed that i wasted time like this. Oh well, I suppose it's my fault for not trying to run the game again sooner.
+I also had a bit of an (unrelated) mental health episode over the past few days, so I didnt get the "Frappy bird" project done as fast as i would have liked. I am feeling much better now and it should not be a problem again. Plus I now know a person in the Gundam model building club I am in apparently not only goes to the same MC campus I do, on the days when I do, but ALSO has a lot of experience in unity, so hopefully I can hire them as a tutor, or at least get questions answered by them or get pointed to good resources at least. So it's been a good 2nd week overall, despite making less progress then I would like. I'm almost done (about half way through) with the Unity basics video as well, and as long as  ̶w̶e̶ ̶f̶o̶l̶l̶o̶w̶ ̶s̶t̶a̶n̶d̶a̶r̶d̶ ̶i̶n̶s̶e̶r̶t̶i̶o̶n̶ ̶p̶r̶o̶c̶e̶d̶u̶r̶e̶ no further major issues arise, everything should be fine.
 
 
 
