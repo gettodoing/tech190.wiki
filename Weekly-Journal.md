@@ -17,7 +17,7 @@ Another "golden" line from our textbook "Dark Souls’ theme? “Good versus evi
 
 I have hit my first REAL roadblock in this class. I've put in the code for spawning in pipes correctly (I've been over it 3 or 4 times by now, its all correct) but it does what its supposed fix. The code I have in *should* spawn in pipes at regular intervals, but instead spawns them all in on each frame, evan though thats not supposed to happen with this code. And class isn't until Thursday so I dont have anyone to ask for help until then.
 
-My issue has fix itself. 
+My issue has fixed itself. 
 I do not know how. 
 I changed nothing.
 Frankly, I do not care, I am simply annoyed that i wasted time like this. Oh well, I suppose it's my fault for not trying to run the game again sooner.
