@@ -31,5 +31,8 @@ Week 3:
 I got my Frappy bird project done somewhat last minute due to life events, but I got it done on time, and have started planning my 2nd "real" game already. Creating Frappy bird was one of the most difficult things I've done on my own this year, and I've done a lot of hard things this year. Much like most of those other hard things I've done this year, this has been worth it, and I am somewhat proud of my work. Or at least decently happy with it. My 2nd game is going to be a lot more complicated, but I think there are enough parts from the video I at least know WHAT it is I need to figure out how to do, and have a rough idea of the elements that will go into it. I'm also trying to contact friends that have used unity before, so I can ask for help or at least be pointed to a good resource. If nothing else, this class is doing its job as a metaphorical "gun to my head" to actually get me to make something.
 
 
+Week 4:
+
+
 
 
