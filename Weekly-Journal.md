@@ -26,6 +26,10 @@ I changed nothing.
 Frankly, I do not care, I am simply annoyed that i wasted time like this. Oh well, I suppose it's my fault for not trying to run the game again sooner.
 I also had a bit of an (unrelated) mental health episode over the past few days, so I didnt get the "Frappy bird" project done as fast as i would have liked. I am feeling much better now and it should not be a problem again. Plus I now know a person in the Gundam model building club I am in apparently not only goes to the same MC campus I do, on the days when I do, but ALSO has a lot of experience in unity, so hopefully I can hire them as a tutor, or at least get questions answered by them or get pointed to good resources at least. So it's been a good 2nd week overall, despite making less progress then I would like. I'm almost done (about half way through) with the Unity basics video as well, and as long as  ̶w̶e̶ ̶f̶o̶l̶l̶o̶w̶ ̶s̶t̶a̶n̶d̶a̶r̶d̶ ̶i̶n̶s̶e̶r̶t̶i̶o̶n̶ ̶p̶r̶o̶c̶e̶d̶u̶r̶e̶ no further major issues arise, everything should be fine.
 
+Week 3:
+
+I got my Flappy bird project done somewhat last minute due to life events, but I got it done on time, and have started planning my 2nd "real" game allready.
+
 
 
 
