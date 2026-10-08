@@ -41,4 +41,9 @@ I have looked at a few forum posts on the official unity forums, and haven't bee
 I finished the Title logo for the game, and learned that Paint actually has a decent toolset nowadays, and is very easy to use. Most of the game's art will likely be created in paint, or possibly photopea (a free, browser based photoshop-like program) if I feel the need for something more complex. I also am about to submit the "WHAT pitch" (one-pager) as I actually created one back during week 3 I believe (guess Im ahead of things for once). Will give it another once-over before I submit.
 
 
+Week 5:
+
+Sorry for being late with this, had a very emotionally complex week. Ive started working on the main menu of my game so I can at least get some part of it done, as the sprite slicer still isn't working. Probably will work on the art heavy parts (Opening and closing slides, all 3 knight helmets ect) next if the ragdoll creation problems persist. Menu is going well for now, had to use some minor work arounds because the walkthrough im using is old by Unity standards. Sorry for short write up this week, as I said this week has been difficult for me. 
+
+
 
