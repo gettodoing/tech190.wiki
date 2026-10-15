@@ -43,7 +43,11 @@ I finished the Title logo for the game, and learned that Paint actually has a de
 
 Week 5:
 
-Sorry for being late with this, had a very emotionally complex week. Ive started working on the main menu of my game so I can at least get some part of it done, as the sprite slicer still isn't working. Probably will work on the art heavy parts (Opening and closing slides, all 3 knight helmets ect) next if the ragdoll creation problems persist. Menu is going well for now, had to use some minor work arounds because the walkthrough im using is old by Unity standards. Sorry for short write up this week, as I said this week has been difficult for me. 
+Sorry for being late with this, had a very emotionally complex week. I've started working on the main menu of my game so I can at least get some part of it done, as the sprite slicer still isn't working. Probably will work on the art heavy parts (Opening and closing slides, all 3 knight helmets ect) next if the ragdoll creation problems persist. Menu is going well for now, had to use some minor work arounds because the walkthrough im using is old by Unity standards. Sorry for short write up this week, as I said this week has been difficult for me.
+
+Week 6:
+
+I have finally gotten the first part of the game 100% finished, the main menu! Now that thats done, the next item I will work on are the beginning, ending and transitional story slides and artwork, and the functionality of those particular scenes (Text appearing, the player pressing a button to make more text appear + continue to the next scene ect. I also have actual code down for my game. So that feels good to finally break that barrier so to speak. Plus now that there is some actual functionality it feels more like I have an actual game rather than just an idea I'm putting together. Sadly the main gameplay is still suffering from delays (read: me working on other things) and I dont even have a ragdoll set up yet. I should probably rush the other aspects so the core of the game (the gameplay) can be worked on.
 
 
 
