@@ -50,4 +50,6 @@ Week 6:
 I have finally gotten the first part of the game 100% finished, the main menu! Now that thats done, the next item I will work on are the beginning, ending and transitional story slides and artwork, and the functionality of those particular scenes (Text appearing, the player pressing a button to make more text appear + continue to the next scene ect. I also have actual code down for my game. So that feels good to finally break that barrier so to speak. Plus now that there is some actual functionality it feels more like I have an actual game rather than just an idea I'm putting together. Sadly the main gameplay is still suffering from delays (read: me working on other things) and I dont even have a ragdoll set up yet. I should probably rush the other aspects so the core of the game (the gameplay) can be worked on.
 
 
+Week 7:
 
+Been busy with other things this week, so not much progress sadly. I have a chunk of the artwork done, but very little programming. I have a friend that I have been trying to meet up with so they can help me with the programming, but havent had our schedules lineup yet sadly. I have a decent chunk of the art assets done at least, I only need one more background and then assets for attacks and various warning indicators. Hopefully Ill get more code down this week. 
